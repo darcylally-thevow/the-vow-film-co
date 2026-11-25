@@ -219,6 +219,10 @@ img {
     grid-column: 1 / -1;
 }
 
+.approach-heading h2 {
+    letter-spacing: 0.01em !important;
+}
+
 .approach-text {
     grid-column: 1;
     grid-row: 2;
@@ -249,7 +253,9 @@ img {
 ========================= */
 
 .films {
-    background: var(--ivory);
+    background-image: url("images/background-texture-1.png") !important;
+    background-repeat: repeat !important;
+    background-size: 250px auto !important;
 }
 
 .films-heading {
@@ -327,6 +333,7 @@ img {
 
 .why-us-heading h2 {
     margin-top: 18px;
+    letter-spacing: 0.01em !important;
 }
 
 .why-us-content {
